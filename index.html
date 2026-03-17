@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A browser-based JavaScript slot machine game with animated reels, localStorage save support, and a jackpot counter." />
+  <title>JavaScript Slot Machine Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="game-container">
+    <header class="hero">
+      <h1>🎰 JavaScript Slot Machine</h1>
+      <p class="subtitle">Spin the reels, grow the jackpot, and save your progress with localStorage.</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-box">
+        <div class="stat-label">Credits</div>
+        <div class="stat-value" id="credits">100</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Bet</div>
+        <div class="stat-value" id="bet">10</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Last Win</div>
+        <div class="stat-value" id="lastWin">0</div>
+      </div>
+      <div class="stat-box jackpot-box">
+        <div class="stat-label">Jackpot</div>
+        <div class="stat-value" id="jackpot">500</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Total Spins</div>
+        <div class="stat-value" id="totalSpins">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Total Won</div>
+        <div class="stat-value" id="totalWon">0</div>
+      </div>
+    </section>
+
+    <section class="slot-machine" aria-label="Slot machine reels">
+      <div class="reel" id="reel1">🍒</div>
+      <div class="reel" id="reel2">🍋</div>
+      <div class="reel" id="reel3">🍊</div>
+    </section>
+
+    <section class="controls">
+      <button class="bet-btn" id="decreaseBet">- Bet</button>
+      <button class="spin-btn" id="spinBtn">Spin</button>
+      <button class="bet-btn" id="increaseBet">+ Bet</button>
+      <button class="reset-btn" id="resetBtn">Reset Game</button>
+      <button class="clear-btn" id="clearSaveBtn">Clear Save</button>
+    </section>
+
+    <p class="message" id="message">Place your bet and spin.</p>
+
+    <section class="info-grid">
+      <div class="panel payouts">
+        <h2>Payout Rules</h2>
+        <ul>
+          <li>⭐ ⭐ ⭐ = 10x bet</li>
+          <li>7 7 7 = 8x bet + jackpot</li>
+          <li>🍒 🍒 🍒 = 6x bet</li>
+          <li>Any 3 matching symbols = 5x bet</li>
+          <li>Any 2 matching symbols = 2x bet</li>
+          <li>Every spin increases the jackpot</li>
+        </ul>
+      </div>
+
+      <div class="panel about">
+        <h2>Project Features</h2>
+        <ul>
+          <li>Pure HTML, CSS, and JavaScript</li>
+          <li>Animated reels with async timing</li>
+          <li>Persistent progress using localStorage</li>
+          <li>Jackpot system with automatic growth</li>
+          <li>Clean structure for easy extension</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
