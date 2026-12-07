@@ -39,11 +39,11 @@ slot-machine-github-repo/
 
 ## Payout Rules
 
-- `⭐ ⭐ ⭐` = 10x bet
-- `7 7 7` = 8x bet + jackpot
-- `🍒 🍒 🍒` = 6x bet
-- Any 3 matching symbols = 5x bet
-- Any 2 matching symbols = 2x bet
+- `⭐ ⭐ ⭐` = 2x bet
+- `7 7 7` = 3x bet + jackpot
+- `🍒 🍒 🍒` = 3x bet
+- Any 3 matching symbols = 3x bet
+- Any 2 matching symbols = 3x bet
 
 ## localStorage Support
 
