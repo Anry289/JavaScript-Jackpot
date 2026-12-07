@@ -30,7 +30,7 @@ slot-machine-github-repo/
 
 ## How the Game Works
 
-- You start with 100 credits.
+- You start with 1.000.000 credits.
 - The default bet is 10 credits.
 - Each spin subtracts the current bet.
 - Each spin also increases the jackpot.
@@ -39,11 +39,11 @@ slot-machine-github-repo/
 
 ## Payout Rules
 
-- `⭐ ⭐ ⭐` = 10x bet
-- `7 7 7` = 8x bet + jackpot
-- `🍒 🍒 🍒` = 6x bet
-- Any 3 matching symbols = 5x bet
-- Any 2 matching symbols = 2x bet
+- `⭐ ⭐ ⭐` = 3x bet
+- `7 7 7` = 3x bet + jackpot
+- `🍒 🍒 🍒` = 3x bet
+- Any 3 matching symbols = 1x bet
+- Any 2 matching symbols = 1x bet
 
 ## localStorage Support
 
